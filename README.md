@@ -1,2 +1,3 @@
 # Super-cool
-Brushing up on coding
+
+Enjoy viewing the projects I have completed. They were fun to do.
